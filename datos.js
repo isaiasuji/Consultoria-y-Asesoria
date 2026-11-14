@@ -70,13 +70,14 @@ window.CYA = {
     fechaTexto: "Viernes 11 de diciembre de 2026 · 6:00 p. m. – 9:30 p. m.",
     lugar: "Salón Social Zapan · dirección exacta al confirmar tu entrada",
     cupos: 50,                             // EDITA: cupos totales
-    cuposVendidos: 0,                      // EDITA a mano a medida que vendas
+    cuposVendidos: 14,                      // EDITA a mano a medida que vendas
     preventaHasta: "2026-11-30",           // EDITA: fin de la preventa
-    // Videos: pega el enlace "embed" de YouTube (ej. https://www.youtube.com/embed/ID) o deja "" para mostrar "Próximamente"
+    // Videos: archivo = ruta del MP4 en assets/video/ (ej. "assets/video/tdtr-1.mp4"), portada = imagen JPG opcional.
+    // También acepta url (enlace embed de YouTube). Vacío = muestra "Próximamente".
     videos: [
-      { titulo: "¿Por qué ganas más y te alcanza igual?", url: "" },
-      { titulo: "El error de las 36 cuotas", url: "" },
-      { titulo: "Qué vas a vivir en la conferencia", url: "" }
+      { titulo: "Lo que te llevas esa noche", archivo: "", portada: "" },
+      { titulo: "Tus extractos, tu plan", archivo: "", portada: "" },
+      { titulo: "Algo así no había pasado en Pereira", archivo: "", portada: "" }
     ]
   }
 };

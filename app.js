@@ -52,7 +52,9 @@
   // ── Videos del evento ─────────────────────────────────────
   const vbox = $('#videos');
   if (vbox && ev.videos) {
-    vbox.innerHTML = ev.videos.map(v => v.url
+    vbox.innerHTML = ev.videos.map(v => v.archivo
+      ? `<figure class="video-wrap"><div class="video has-file"><video src="${esc(v.archivo)}"${v.portada ? ` poster="${esc(v.portada)}"` : ''} controls playsinline preload="metadata"></video></div><figcaption>${esc(v.titulo)}</figcaption></figure>`
+      : v.url
       ? `<div class="video"><iframe src="${esc(v.url)}" title="${esc(v.titulo)}" allowfullscreen loading="lazy"></iframe></div>`
       : `<div class="video"><div class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></div><small>Próximamente</small><h4>${esc(v.titulo)}</h4></div>`
     ).join('');
