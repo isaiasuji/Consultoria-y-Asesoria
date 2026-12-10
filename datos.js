@@ -66,8 +66,8 @@ window.CYA = {
   evento: {
     titulo: "Tu dinero, tus reglas",
     subtitulo: "Conferencia de finanzas personales para construir riqueza y tranquilidad",
-    fechaISO: "2026-12-11T18:00:00-05:00", // EDITA: fecha y hora de inicio (hora Colombia)
-    fechaTexto: "Viernes 11 de diciembre de 2026 · 6:00 p. m. – 9:30 p. m.",
+    fechaISO: "2026-12-19T15:00:00-05:00", // EDITA: fecha y hora de inicio (hora Colombia)
+    fechaTexto: "Sábado 19 de diciembre de 2026 · 3:00 p. m. – 6:30 p. m.",
     lugar: "Salón Social Zapan · dirección exacta al confirmar tu entrada",
     cupos: 50,                             // EDITA: cupos totales
     cuposVendidos: 14,                      // EDITA a mano a medida que vendas
@@ -75,7 +75,7 @@ window.CYA = {
     // Videos: archivo = ruta del MP4 en assets/video/ (ej. "assets/video/tdtr-1.mp4"), portada = imagen JPG opcional.
     // También acepta url (enlace embed de YouTube). Vacío = muestra "Próximamente".
     videos: [
-      { titulo: "Lo que te llevas esa noche", archivo: "", portada: "" },
+      { titulo: "Lo que te llevas esa tarde", archivo: "", portada: "" },
       { titulo: "Tus extractos, tu plan", archivo: "", portada: "" },
       { titulo: "Algo así no había pasado en Pereira", archivo: "", portada: "" }
     ]
