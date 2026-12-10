@@ -21,15 +21,15 @@ window.CYA = {
   // ── Boletín del Bolsillo (gratis) ────────────────────────
   // Cada mes: sube el PDF a assets/docs/ y cambia estos datos.
   boletin: {
-    mes: "Octubre 2026",
-    edicion: 1,
-    archivo: "assets/docs/Boletin_del_Bolsillo_Octubre_2026.pdf",
-    paginas: ["assets/img/boletin-oct-p-1.jpg", "assets/img/boletin-oct-p-2.jpg", "assets/img/boletin-oct-p-3.jpg", "assets/img/boletin-oct-p-4.jpg"],
-    disponibleHasta: "2026-11-30",         // fecha en que llega la siguiente edición
+    mes: "Noviembre 2026",
+    edicion: 2,
+    archivo: "assets/docs/Boletin_del_Bolsillo_Noviembre_2026.pdf",
+    paginas: ["assets/img/boletin-nov-p-1.jpg", "assets/img/boletin-nov-p-2.jpg", "assets/img/boletin-nov-p-3.jpg", "assets/img/boletin-nov-p-4.jpg"],
+    disponibleHasta: "2027-01-10",         // fecha en que llega la siguiente edición
     adelanto: [
-      { cifra: "6,29%", texto: "inflación anual: qué le está haciendo a tu ahorro" },
-      { cifra: "28,34%", texto: "tasa de usura: cuánto te cuesta diferir una compra" },
-      { cifra: "1 de 3", texto: "empresas sobrevive cinco años: por qué cierran las demás" }
+      { cifra: "6,62%", texto: "inflación anual: la más alta desde julio de 2024" },
+      { cifra: "29,27%", texto: "tasa de usura de diciembre: cuánto te cuesta diferir" },
+      { cifra: "20 dic", texto: "plazo de la prima: cómo repartirla antes de que llegue" }
     ]
   },
 
