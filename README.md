@@ -16,7 +16,6 @@
 - **Evento:** título, fecha (`fechaISO` mueve la cuenta regresiva), lugar, cupos y `cuposVendidos` (actualízalo a mano), fin de preventa y enlaces de YouTube de tus videos (formato `https://www.youtube.com/embed/ID`).
 - **Boletín del mes:** sube el PDF nuevo a `assets/docs/`, las 4 miniaturas a `assets/img/` y cambia `boletin`.
 
-⚠️ Los datos del evento son de ejemplo: cámbialos antes de publicar.
 
 ## El ensayo CFO NO está en el sitio
 Es de pago: lo envías tú por correo o WhatsApp al confirmar el pago. Nunca lo subas a `assets/`.

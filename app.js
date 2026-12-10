@@ -76,7 +76,7 @@
   // ── Página de compra ──────────────────────────────────────
   const ck = $('#checkout');
   if (ck) {
-    const id = new URLSearchParams(location.search).get('p') || 'evento-preventa';
+    const id = new URLSearchParams(location.search).get('p') || 'evento-general';
     const p = (D.productos || {})[id];
     if (!p) { ck.innerHTML = '<p class="lede">Producto no encontrado. <a href="index.html" style="color:#6ab0de">Volver al inicio</a></p>'; return; }
     const esEvento = id.startsWith('evento');

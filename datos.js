@@ -45,24 +45,25 @@ window.CYA = {
       imagen: "assets/img/cfo-p-01.jpg"
     },
     "evento-preventa": {
-      nombre: "Entrada · Conferencia «Tu dinero, tus reglas» (oferta de lanzamiento)",
+      // La oferta de lanzamiento venció el 30 nov 2026; este id se conserva para enlaces viejos.
+      nombre: "Entrada · Conferencia «Tu dinero, tus reglas»",
       tipo: "Evento presencial · 3 horas y media · pausa para refrigerio",
-      precio: 50000,                       // EDITA: oferta de lanzamiento
-      precioAntes: 100000,                 // EDITA: precio general, se muestra tachado
+      precio: 100000,                      // EDITA: precio de temporada
+      precioAntes: 0,                      // 0 = no mostrar precio tachado
       entrega: "Recibes tu entrada con código QR por WhatsApp en menos de 24 horas después de confirmar el pago.",
       imagen: "assets/img/perfil-400.jpg"
     },
     "evento-general": {
       nombre: "Entrada · Conferencia «Tu dinero, tus reglas»",
       tipo: "Evento presencial · 3 horas y media · pausa para refrigerio",
-      precio: 160000,                      // EDITA: precio general
+      precio: 100000,                      // EDITA: precio de temporada
       precioAntes: 0,
       entrega: "Recibes tu entrada con código QR por WhatsApp en menos de 24 horas después de confirmar el pago.",
       imagen: "assets/img/perfil-400.jpg"
     }
   },
 
-  // ── Próximo evento (DATOS DE EJEMPLO: reemplázalos) ──────
+  // ── Próximo evento ───────────────────────────────────────
   evento: {
     titulo: "Tu dinero, tus reglas",
     subtitulo: "Conferencia de finanzas personales para construir riqueza y tranquilidad",
@@ -70,7 +71,7 @@ window.CYA = {
     fechaTexto: "Sábado 19 de diciembre de 2026 · 3:00 p. m. – 6:30 p. m.",
     lugar: "Salón Social Zapan · dirección exacta al confirmar tu entrada",
     cupos: 50,                             // EDITA: cupos totales
-    cuposVendidos: 14,                      // EDITA a mano a medida que vendas
+    cuposVendidos: 36,                     // EDITA a mano a medida que vendas
     preventaHasta: "2026-11-30",           // EDITA: fin de la preventa
     // Videos: archivo = ruta del MP4 en assets/video/ (ej. "assets/video/tdtr-1.mp4"), portada = imagen JPG opcional.
     // También acepta url (enlace embed de YouTube). Vacío = muestra "Próximamente".
