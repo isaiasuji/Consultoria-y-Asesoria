@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Descarga la plantilla de presupuesto del taller «Tu dinero, tus reglas» con el código que recibiste en el evento." />
+  <meta property="og:title" content="Plantilla del taller «Tu dinero, tus reglas»" />
+  <meta property="og:description" content="Descarga la plantilla de presupuesto del taller «Tu dinero, tus reglas» con el código que recibiste en el evento." />
+  <meta property="og:image" content="assets/img/perfil-400.png" />
+  <title>Plantilla del taller — Consultoría &amp; Asesoría</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="extras.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-box" style="padding:0;border-radius:50%"><img src="assets/img/perfil-400.png" alt="Consultoría & Asesoría" style="width:100%;height:100%" /></div>
+      <span class="nav-brand cg">Consultoría <em>&amp;</em> Asesoría</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="boletin.html" >Boletines</a>
+      <a href="eventos.html" class="active">Eventos</a>
+      <a href="escribenos.html">Escríbenos</a>
+      <a href="escribenos.html#agendar" class="nav-cta">Agendar cita</a>
+    </div>
+    <button class="hamburger" id="hambBtn" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menú móvil">
+    <a href="index.html">Inicio</a>
+    <a href="quienes-somos.html">Quiénes somos</a>
+    <a href="boletin.html" >Boletines</a>
+    <a href="eventos.html" class="active">Eventos</a>
+    <a href="escribenos.html">Escríbenos</a>
+    <a href="escribenos.html#agendar">Agendar cita →</a>
+  </nav>
+  <section class="wrap" style="max-width:720px;margin:0 auto;padding:120px 24px 80px">
+    <span class="gift-tag">🔒 Solo para asistentes del taller</span>
+    <h1 class="cg" style="margin:.4em 0 .3em">Tu <strong>plantilla</strong> de <em>presupuesto</em></h1>
+    <p>Escribe el código que te entregamos en «Tu dinero, tus reglas» y descarga la plantilla en Excel: presupuesto contra ejecutado, ingresos y gastos fijos y variables, ahorro para emergencias y para objetivos, inversión y el semáforo de tus extractos.</p>
+    <form id="plForm" autocomplete="off" style="display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 12px">
+      <input id="plCode" type="text" placeholder="Código del taller" aria-label="Código del taller" required style="flex:1 1 220px;padding:14px 16px;border-radius:10px;border:1px solid #2e4a62;background:#0d1828;color:#fff;font-size:1rem;letter-spacing:.08em;text-transform:uppercase" />
+      <button type="submit" class="btn btn-gold" id="plBtn">Descargar plantilla</button>
+    </form>
+    <p id="plMsg" class="fine" role="status" aria-live="polite"></p>
+    <p class="fine" style="margin-top:32px">¿No tienes el código? Escríbenos por <a href="https://wa.me/573043420425" style="color:#4a90c4">WhatsApp</a>. Herramienta educativa: no es asesoría de inversión ni recomendación de productos financieros.</p>
+  </section>
+
+  <footer>
+    <div class="ft-logo-row">
+      <div class="ft-logo-box" style="padding:0;border-radius:50%"><img src="assets/img/perfil-400.png" alt="Logo" style="width:100%;height:100%" /></div>
+      <span class="ft-brand cg">Consultoría <em>&amp;</em> Asesoría</span>
+    </div>
+    <div class="ft-contact">
+      <div class="ft-item"><strong>Email</strong>&nbsp;<a href="mailto:isaiasuji@gmail.com" style="color:#4a90c4;">isaiasuji@gmail.com</a></div>
+      <div class="ft-item"><strong>WhatsApp</strong>&nbsp;<a href="https://wa.me/573043420425" style="color:#4a90c4;">304 342 0425</a></div>
+      <div class="ft-item"><strong>Instagram</strong>&nbsp;<a href="https://www.instagram.com/cya_financiero/" style="color:#4a90c4;">@cya_financiero</a></div>
+      <div class="ft-item"><strong>Ciudad</strong>&nbsp;Pereira, Colombia</div>
+    </div>
+    <div class="ft-links">
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="boletin.html">Boletín del Bolsillo</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="escribenos.html">Escríbenos</a>
+    </div>
+    <p class="ft-copy" style="color:#2e4a62">© 2026 Consultoría &amp; Asesoría · Pereira, Colombia · Todos los derechos reservados</p>
+  </footer>
+
+  <script src="datos.js"></script>
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+  <script>
+  (function(){
+    const form=document.getElementById('plForm'), msg=document.getElementById('plMsg'), btn=document.getElementById('plBtn');
+    form.addEventListener('submit', async function(e){
+      e.preventDefault();
+      const code=document.getElementById('plCode').value.trim().toUpperCase().replace(/\s+/g,'');
+      if(!code) return;
+      btn.disabled=true; msg.textContent='Verificando…'; msg.style.color='';
+      try{
+        const buf=new Uint8Array(await (await fetch('assets/docs/plantilla-tdtr.bin',{cache:'no-store'})).arrayBuffer());
+        const salt=buf.slice(0,16), iv=buf.slice(16,28), ct=buf.slice(28);
+        const base=await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
+        const key=await crypto.subtle.deriveKey({name:'PBKDF2', salt, iterations:250000, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+        const plain=await crypto.subtle.decrypt({name:'AES-GCM', iv}, key, ct);
+        const blob=new Blob([plain],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+        const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='Plantilla Tu dinero tus reglas.xlsx';
+        document.body.appendChild(a); a.click(); a.remove();
+        msg.textContent='✔ Listo, tu plantilla se está descargando.'; msg.style.color='#3ecf8e';
+      }catch(err){
+        msg.textContent='Ese código no es válido. Revísalo e inténtalo de nuevo.'; msg.style.color='#ff7a7a';
+      }finally{ btn.disabled=false; }
+    });
+  })();
+  </script>
+</body>
+</html>
