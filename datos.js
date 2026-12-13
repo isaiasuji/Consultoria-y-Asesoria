@@ -47,7 +47,7 @@ window.CYA = {
     "evento-preventa": {
       // La oferta de lanzamiento venció el 30 nov 2026; este id se conserva para enlaces viejos.
       nombre: "Entrada · Conferencia «Tu dinero, tus reglas»",
-      tipo: "Evento presencial · 3 horas y media · pausa para refrigerio",
+      tipo: "Evento presencial · 4 horas · pausa para refrigerio",
       precio: 100000,                      // EDITA: precio de temporada
       precioAntes: 0,                      // 0 = no mostrar precio tachado
       entrega: "Recibes tu entrada con código QR por WhatsApp en menos de 24 horas después de confirmar el pago.",
@@ -55,7 +55,7 @@ window.CYA = {
     },
     "evento-general": {
       nombre: "Entrada · Conferencia «Tu dinero, tus reglas»",
-      tipo: "Evento presencial · 3 horas y media · pausa para refrigerio",
+      tipo: "Evento presencial · 4 horas · pausa para refrigerio",
       precio: 100000,                      // EDITA: precio de temporada
       precioAntes: 0,
       entrega: "Recibes tu entrada con código QR por WhatsApp en menos de 24 horas después de confirmar el pago.",
@@ -67,9 +67,9 @@ window.CYA = {
   evento: {
     titulo: "Tu dinero, tus reglas",
     subtitulo: "Conferencia de finanzas personales para construir riqueza y tranquilidad",
-    fechaISO: "2026-12-19T15:00:00-05:00", // EDITA: fecha y hora de inicio (hora Colombia)
-    fechaTexto: "Sábado 19 de diciembre de 2026 · 3:00 p. m. – 6:30 p. m.",
-    lugar: "Salón Social Zapan · dirección exacta al confirmar tu entrada",
+    fechaISO: "2026-12-19T16:00:00-05:00", // EDITA: fecha y hora de inicio (hora Colombia)
+    fechaTexto: "Sábado 19 de diciembre de 2026 · 4:00 p. m. – 8:00 p. m.",
+    lugar: "Pereira · lugar por confirmar (te lo enviamos al confirmar tu entrada)",
     cupos: 50,                             // EDITA: cupos totales
     cuposVendidos: 36,                     // EDITA a mano a medida que vendas
     preventaHasta: "2026-11-30",           // EDITA: fin de la preventa
