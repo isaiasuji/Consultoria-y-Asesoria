@@ -76,9 +76,9 @@ window.CYA = {
     // Videos: archivo = ruta del MP4 en assets/video/ (ej. "assets/video/tdtr-1.mp4"), portada = imagen JPG opcional.
     // También acepta url (enlace embed de YouTube). Vacío = muestra "Próximamente".
     videos: [
-      { titulo: "Lo que te llevas esa tarde", archivo: "", portada: "" },
-      { titulo: "Tus extractos, tu plan", archivo: "", portada: "" },
-      { titulo: "Algo así no había pasado en Pereira", archivo: "", portada: "" }
+      { titulo: "Lo que te llevas esa tarde", archivo: "assets/video/tdtr-1.mp4", portada: "assets/img/tdtr-1-portada.jpg" },
+      { titulo: "Tus extractos, tu plan", archivo: "assets/video/tdtr-2.mp4", portada: "assets/img/tdtr-2-portada.jpg" },
+      { titulo: "Algo así no había pasado en Pereira", archivo: "assets/video/tdtr-3.mp4", portada: "assets/img/tdtr-3-portada.jpg" }
     ]
   }
 };
